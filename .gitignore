@@ -1,0 +1,5 @@
+# game files, saves and logs stay on your computer
+.DS_Store
+doom-coop/
+*.log
+*.ini
